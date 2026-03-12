@@ -1,0 +1,7 @@
+particle_count: 1000
+iterations: 1000
+lr: 1.0
+alpha: 0.9
+adagrad: True
+sigma: 0.4
+epsilon: 0.6

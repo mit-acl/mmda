@@ -1,0 +1,15 @@
+.env
+build
+*.pcd
+*.vscode/
+*.egg-info/
+__pycache__/
+.ipynb_checkpoints
+
+*.ply
+*.json
+*.pdf
+
+*.npz
+*.png
+*.pkl
